@@ -1,0 +1,3 @@
+Hey I'm parwa and I'm enjoying learning Python
+from Harry, Also I'm exploring new technologies like AI/ML and making
+projects on it!.
